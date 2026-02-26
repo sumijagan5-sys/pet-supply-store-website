@@ -1,0 +1,154 @@
+:root{
+  --primary:#1C49C2;
+  --secondary:#98FB98;
+  --button:#0045FF;
+}
+
+body{
+  margin:0;
+  font-family:'Montserrat',sans-serif;
+}
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+/* Header */
+.header{
+  background:var(--primary);
+  color:white;
+}
+
+.nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 0;
+}
+
+nav a{
+  color:white;
+  margin-left:25px;
+  text-decoration:none;
+  font-weight:600;
+}
+
+/* Hero */
+.hero img{
+  width:100%;
+  display:block;
+}
+
+/* Shop */
+.shop{
+  text-align:center;
+  padding:50px 0;
+}
+
+.pets{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  flex-wrap:wrap;
+}
+
+.pet img{
+  width:90px;
+  background:var(--secondary);
+  border-radius:50%;
+  padding:18px;
+}
+
+/* Products */
+.products{
+  padding:50px 0;
+  text-align:center;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:25px;
+  margin-top:30px;
+}
+
+.card img{
+  width:100%;
+}
+
+/* Offer */
+.offer{
+  background:#e8f0ff;
+  padding:40px 0;
+}
+
+.offer-box{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:40px;
+}
+
+.offer-text button{
+  background:var(--button);
+  color:white;
+  border:none;
+  padding:10px 20px;
+  margin-top:10px;
+}
+
+/* Services */
+.services{
+  padding:50px 0;
+  text-align:center;
+}
+
+.service-grid{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  margin-top:20px;
+  flex-wrap:wrap;
+}
+
+.service-grid img{
+  width:100px;
+}
+
+/* Footer */
+footer{
+  background:var(--primary);
+  color:white;
+  padding:40px 0;
+}
+
+.footer-grid{
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+}
+
+/* ===== Responsive ===== */
+@media(max-width:900px){
+  .grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .offer-box{
+    flex-direction:column;
+    text-align:center;
+  }
+}
+
+@media(max-width:600px){
+  .nav{
+    flex-direction:column;
+    gap:10px;
+  }
+
+  .grid{
+    grid-template-columns:1fr;
+  }
+}
